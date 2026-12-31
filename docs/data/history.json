@@ -547,5 +547,23 @@
       "cross",
       "proof"
     ]
+  },
+  {
+    "run_id": "20261231_152951",
+    "ts": "2026-12-31T15:29:51Z",
+    "whitelist_n": 0,
+    "whitelist_heavy_n": 0,
+    "whitelist_medium_n": 0,
+    "whitelist_fast_n": 0,
+    "added": [],
+    "removed": [],
+    "symbols_heavy": [],
+    "symbols_medium": [],
+    "symbols_fast": [],
+    "symbols": [],
+    "sources": [
+      "cross",
+      "proof"
+    ]
   }
 ]
